@@ -37,7 +37,7 @@ section,footer{padding:clamp(64px,9vw,130px) var(--g)}
 .ad h1{font-size:min(16.4vw,30svh);line-height:1.08;white-space:nowrap;transform:rotate(-2.5deg);letter-spacing:-.005em}
 .ad p{margin:clamp(34px,4.7vw,74px) auto 0;font-size:clamp(19px,1.9vw,27px);line-height:1.35;font-weight:600;max-width:27em;text-wrap:balance}
 .yigin{position:absolute;inset:0;z-index:2;pointer-events:none;display:flex;flex-wrap:wrap;align-content:flex-end;justify-content:center;gap:8px;overflow:hidden}
-.yigin img{pointer-events:auto;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-drag:none;filter:drop-shadow(7px 9px 0 rgba(74,10,28,.24))}
+.yigin img{pointer-events:auto;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;-webkit-user-drag:none;filter:drop-shadow(7px 9px 0 rgba(74,10,28,.24))}
 .yigin.oyun{display:block}.yigin.oyun img{position:absolute;left:0;top:0;max-width:none;will-change:transform}
 .yigin img:active{cursor:grabbing}
 
@@ -148,7 +148,7 @@ h2{font-size:clamp(50px,8.4vw,124px)}
 <script src="js/matter.min.js" defer></script>
 <script>
 {
-const V=[["DhVXjfzBOHR","57","Pringles kaç para?"],["DhTVwG1vz-K","55","Hangi çikolata daha az şekerli?"],["DhS87hyM1CH","54","Nutella ile Peripella arasındaki fark"],["DhSa-31ROVW","53","Starbucks latte kaç para?"],["DhQslIYhAUE","01","Asgari ücret zammı"],["DhQhGauRl8q","02","Servis ücretini ödemen şart mı?"],["DhQX2lmOjSm","03","iPhone Gürcistan'da kaça?"],["DhP2Yb3hBNT","04","Ekmek kaç lira olacak?"],["DhP16SMPnpw","05","ŞOK'ta geçen yılın fiyatı"],["DhNzO56sz7G","06","Yılbaşı hindisi kaç lira?"],["DhKggp-vN00","07","Asgari ücret ne olur?"],["DhGDOKGS__e","08","Markette Hermès"],["DhBOPaVBj8t","09","Vergi borcu nerede?"],["DhAKoFXBwTp","10","Motorinin ne kadarı vergi?"],["Dg-oKxSs7G1","11","Savaş yılında düğün"],["Dg7mQ6RyBzY","12","Araba almanın zamanı mı?"],["Dg28Nn1tZ2L","13","Elektrikli AMG'nin vergisi"],["Dg2bTp9vQ2G","14","Maaş nasıl eridi?"],["Dg0LDMlM6nk","15","Kaç icra dosyası bekliyor?"],["Dgxq638h79Z","16","Bir gün farkla emeklilik"],["DguX9ZhAhco","17","Asgari ücret kararı"],["DgmgK4Jg7DS","18","Mutfak ayda kaç lira?"],["DgfT1aiMLqi","20","Enflasyon gerçekten düştü mü?"],["Dge5H7KPwIr","21","Doğal gazda tek metreküpün farkı"],["DgdDJr8BvYq","22","131 fon tasfiyede"],["DgcX1PxBTaE","23","Buzda kazayı kasko öder mi?"],["DgVG-6suBJU","24","Emekli ocakta ne alacak?"],["DgS5rsDBEfg","25","Maaş şehre göre olur mu?"],["DgSU7EuNjF0","26","Batum'da Beşiktaş"],["DgPhk_Bh6MW","27","18 günde tahliye"],["Df9-oOqhZVo","28","Tekstil neden kapanıyor?"],["Df4yzKGBDBM","29","Doğal gazda 1 metreküp aşarsan"],["Df4W_agyYBo","30","Konya metrosu neden yok?"],["Df2g-X9S3UF","31","Şeker markette neden ucuz?"],["Df2GbYXJGlZ","32","Konya barajları doldu"],["Dfx1-oChf-u","33","Fransa maçı bitti"],["DfsTx3Wybx9","35","Fon krizinde ne oldu?"],["Dfo5Jgkhtm4","38","Konya'da bu hafta"],["DfnHL7aBKNR","39","GTA 6 için sayaç başladı"],["Dfce7EKs90k","41","Markana özel Reels"]];
+const V=[["DhVXjfzBOHR","57","Pringles kaç para?"],["DhTVwG1vz-K","55","Hangi çikolata daha az şekerli?"],["DhS87hyM1CH","54","Nutella ile Peripella arasındaki fark"],["DhSa-31ROVW","53","Starbucks latte kaç para?"],["DhQhGauRl8q","02","Servis ücretini ödemen şart mı?"],["DhQX2lmOjSm","03","iPhone Gürcistan'da kaça?"],["DhP2Yb3hBNT","04","Ekmek kaç lira olacak?"],["DhP16SMPnpw","05","ŞOK'ta geçen yılın fiyatı"],["DhNzO56sz7G","06","Yılbaşı hindisi kaç lira?"],["DhGDOKGS__e","08","Markette Hermès"],["DhAKoFXBwTp","10","Motorinin ne kadarı vergi?"],["Dg28Nn1tZ2L","13","Elektrikli AMG'nin vergisi"],["DgmgK4Jg7DS","18","Mutfak ayda kaç lira?"],["Df2g-X9S3UF","31","Şeker markette neden ucuz?"],["DfnHL7aBKNR","39","GTA 6 için sayaç başladı"]];
 document.getElementById('iz').innerHTML=V.map((v,i)=>`<a style="--r:${[-1.6,1.1,-.8,1.7,-1.2][i%5]}deg" href="https://www.instagram.com/reel/${v[0]}/" target="_blank" rel="noopener"><img src="k/${v[1]}.webp" width="540" height="720" loading="lazy" alt="${v[2]}"></a>`).join('');
 const q=["Kahven neden bu fiyata?","Telefonun kaça geldi?","Hamburgerde ne ödüyorsun?","Bu ayakkabı niye pahalı?","En son neye “ha!” dedin?"].map(t=>`<span>${t}</span>`).join('');
 document.getElementById('serit').innerHTML=q+q+q+q;
@@ -170,12 +170,15 @@ addEventListener('load',()=>{
     const x=W*(.1+.8*((i*5)%S.length)/(S.length-1)),y=-160-i*150;
     const g=S[i][3]?Bodies.circle(x,y,(a+b)/4*.94,o):Bodies.rectangle(x,y,a*.9,b*.9,{...o,chamfer:{radius:Math.min(a,b)*.2}});
     Composite.add(w,g);return g});
-  let tut=null,yer={x:0,y:0};
-  const nokta=e=>{const r=K.getBoundingClientRect();return{x:e.clientX-r.left,y:e.clientY-r.top}};
-  E.forEach((m,i)=>m.addEventListener('pointerdown',e=>{yer=nokta(e);Matter.Sleeping.set(G[i],false);const c=Math.cos(-G[i].angle),s=Math.sin(-G[i].angle),dx=yer.x-G[i].position.x,dy=yer.y-G[i].position.y;
-    tut=Constraint.create({pointA:yer,bodyB:G[i],pointB:{x:dx,y:dy},stiffness:.16,damping:.08,length:0});Composite.add(w,tut);m.setPointerCapture(e.pointerId);uyan()}));
-  addEventListener('pointermove',e=>{if(tut){const n=nokta(e);tut.pointA.x=n.x;tut.pointA.y=n.y}});
-  const birak=()=>{if(tut){Composite.remove(w,tut);tut=null}};addEventListener('pointerup',birak);addEventListener('pointercancel',birak);
+  /* her parmak kendi nesnesini tutar */
+  const el=new Map(),nokta=e=>{const r=K.getBoundingClientRect();return{x:e.clientX-r.left,y:e.clientY-r.top}};
+  const birak=e=>{const t=el.get(e.pointerId);if(t){Composite.remove(w,t);el.delete(e.pointerId)}};
+  E.forEach((m,i)=>{m.addEventListener('pointerdown',e=>{if(e.button)return;birak(e);const n=nokta(e),g=G[i];uyan();
+    const t=Constraint.create({pointA:n,bodyB:g,pointB:{x:n.x-g.position.x,y:n.y-g.position.y},stiffness:e.pointerType==='mouse'?.16:.28,damping:.08,length:0});
+    Composite.add(w,t);el.set(e.pointerId,t);try{m.setPointerCapture(e.pointerId)}catch(_){}});
+    m.addEventListener('contextmenu',e=>e.preventDefault())});
+  addEventListener('pointermove',e=>{const t=el.get(e.pointerId);if(t){const n=nokta(e);t.pointA.x=n.x;t.pointA.y=n.y;Matter.Sleeping.set(t.bodyB,false)}});
+  addEventListener('pointerup',birak);addEventListener('pointercancel',birak);
   const uyan=()=>G.forEach(g=>Matter.Sleeping.set(g,false));
   let gor=true,son=0,art=0;new IntersectionObserver(x=>{gor=x[0].isIntersecting}).observe(K);
   const ciz=()=>G.forEach((g,i)=>{const[a,b]=olc[i];E[i].style.transform=`translate(${g.position.x-a/2}px,${g.position.y-b/2}px) rotate(${g.angle}rad)`;
