@@ -54,12 +54,12 @@ section{padding:clamp(72px,9vw,150px) var(--g)}
 .bas{display:grid;grid-template-columns:minmax(0,2.3fr) minmax(0,1fr);gap:24px 60px;align-items:end;margin-bottom:clamp(36px,5vw,80px)}
 .bas p{font-size:clamp(18px,1.4vw,22px);max-width:26em;padding-bottom:.5em}
 .duvar{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(22px,2.4vw,40px) clamp(12px,1.4vw,24px)}
-.pr{text-decoration:none;grid-column:span 6;display:block}
+.pr{text-decoration:none;grid-column:span 3;display:block}.pr:nth-child(-n+2){grid-column:span 6}.pr:nth-child(n+3) h3{font-size:clamp(20px,1.5vw,25px)}
 .pr figure{overflow:hidden;position:relative;aspect-ratio:1616/1264;background:#0008}
 .pr img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.1,1)}
 .pr:hover img,.pr:focus-visible img{transform:scale(1.045)}
 .pr h3{font-size:clamp(23px,1.9vw,31px);margin:14px 0 4px;line-height:1.1}.pr span{opacity:.86;font-size:17px}
-.dolu{display:grid;grid-template-columns:repeat(8,1fr);gap:clamp(8px,.9vw,16px);margin-top:clamp(30px,3.4vw,56px)}
+.dolu{display:grid;grid-template-columns:repeat(10,1fr);gap:clamp(8px,.9vw,16px);margin-top:clamp(30px,3.4vw,56px)}
 .dolu a{display:block;aspect-ratio:3/4;overflow:hidden;background:var(--sari)}
 .dolu img,.dolu svg{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s cubic-bezier(.2,.7,.1,1)}.dolu a:hover img{transform:scale(1.06)}
 .koca{position:relative;display:flex;justify-content:space-between;align-items:center;gap:20px;margin-top:clamp(36px,4.5vw,72px);padding:clamp(24px,3.2vw,54px) clamp(22px,3.4vw,60px);background:#fff;color:var(--ekran);text-decoration:none;overflow:hidden;isolation:isolate}
@@ -128,7 +128,7 @@ section{padding:clamp(72px,9vw,150px) var(--g)}
 
 @media(max-width:900px){
 .bas,.sahne,.ikili,.uch{grid-template-columns:1fr}
-.pr,.pr:first-child,.pr:nth-child(n){grid-column:span 6}.pr:first-child,.pr:nth-child(4){grid-column:span 12}.pr:first-child figure{aspect-ratio:1616/1264;flex:none}.pr:nth-child(2) figure,.pr:nth-child(3) figure{aspect-ratio:1616/1264}.pr:nth-child(4) figure{aspect-ratio:16/9}.pr:nth-child(4) img{object-position:50% 100%}
+.pr:nth-child(n){grid-column:span 6}.pr:nth-child(-n+2){grid-column:span 12}
 .dolu{display:flex;overflow-x:auto;scrollbar-width:none;margin-inline:calc(var(--g)*-1);padding-inline:var(--g)}.dolu a{flex:none;width:130px}
 .sahne{gap:28px}.sayi{font-size:29vw}.sahne h3{min-height:0;margin-top:18px}.perde{width:min(74vw,340px);order:-1}
 .sira{overflow-x:auto;scrollbar-width:none;margin-inline:calc(var(--g)*-1);padding:6px var(--g) 0}.sira button{flex:none;width:calc(var(--w)*6px)}
@@ -151,8 +151,8 @@ section{padding:clamp(72px,9vw,150px) var(--g)}
 <main>
 <section class="be" id="behance"><div class="ic">
   <div class="bas"><h2>Detaylı portfolyo için Behance</h2><p>Her işin nasıl yapıldığını orada fikirden kapağa kadar adım adım anlattım.</p></div>
-  <div class="duvar"><a class="pr" href="https://www.behance.net/gallery/260727455/Emekli-Zamm-61-bin-izlenen-Facebook-videosu" target="_blank" rel="noopener"><figure><img src="b/emekli.webp" alt="" loading="lazy"></figure><h3>Emekli Zammı</h3><span>Facebook’ta 61 bin izlendi</span></a><a class="pr" href="https://www.behance.net/gallery/260727787/Havana-Neden-Vuruldu-X-icin-haber-videosu" target="_blank" rel="noopener"><figure><img src="b/kuba.webp" alt="" loading="lazy"></figure><h3>Havana Neden Vuruldu?</h3><span>Dünya gündemi, haber videosu</span></a><a class="pr" href="https://www.behance.net/gallery/260727847/Rakam-Ne-Demek-Guendem-videolar-ve-kapaklar" target="_blank" rel="noopener"><figure><img src="b/seri.webp" alt="" loading="lazy"></figure><h3>Rakam Ne Demek?</h3><span>Dört videoluk fiyat serisi</span></a><a class="pr" href="https://www.behance.net/gallery/260437317/Bir-Bardak-Su-5-Ayr-Reklam" target="_blank" rel="noopener"><figure><img src="b/su.webp" alt="" loading="lazy"></figure><h3>Bir Bardak Su, 5 Ayrı Reklam</h3><span>Aynı ürüne beş ayrı reklam dili</span></a></div>
-  <div class="dolu"><a href="https://www.behance.net/gallery/260500153/Ylbasna-Hangisi-Kuruyemis-Reelsi-Nasl-Yapld" target="_blank" rel="noopener"><img src="k/60.webp?3" alt="Kuruyemiş projesi" loading="lazy"></a><a href="https://www.behance.net/gallery/260493507/Lescon-Benzinlikte-Dogdu" target="_blank" rel="noopener"><img src="k/59.webp?3" alt="Lescon projesi" loading="lazy"></a><a href="https://www.behance.net/gallery/260459313/1-Kutu-Pringles-2-Paket-Patos-Marka-videosu" target="_blank" rel="noopener"><img src="k/57.webp?3" alt="Cips projesi" loading="lazy"></a><a href="https://www.behance.net/gallery/260458599/Netflix-mi-Disney-m-Marka-karslastrma-videosu" target="_blank" rel="noopener"><img src="k/58.webp?3" alt="Netflix ve Disney+ projesi" loading="lazy"></a><a href="https://www.behance.net/gallery/260437239/Cikolata-Kac-Para-Marka-Karslastrma-Videosu" target="_blank" rel="noopener"><img src="k/55.webp?3" alt="Çikolata projesi" loading="lazy"></a><a href="https://www.behance.net/gallery/260437191/Latte-Kac-Para-Marka-Videosu" target="_blank" rel="noopener"><img src="k/53.webp?3" alt="Latte projesi" loading="lazy"></a><a href="https://www.behance.net/gallery/260437125/Nutella-m-Peripella-m-Bcakla-Kurgulanan-Video" target="_blank" rel="noopener"><img src="k/54.webp?3" alt="Nutella projesi" loading="lazy"></a><a href="https://www.behance.net/gallery/260437039/HA-Kac-Para-Marka-Kimligi" target="_blank" rel="noopener" aria-label="HA! kimliği projesi" style="display:grid;place-items:center;padding:14%"><svg viewBox="0 0 300 226" role="img" aria-label="HA!"><g transform="rotate(-6 150 110)"><text x="0" y="205" font-family="Anton,Impact" font-size="200" fill="#4a0a1c" textLength="192">HA</text><g transform="translate(214 3) rotate(9 40 90)" fill="#e5202e"><path d="M40 0 78 34 68 146H12L2 34Z"/><circle cx="40" cy="33" r="10" fill="#ffcb1f"/><circle cx="40" cy="184" r="21"/></g></g></svg></a></div>
+  <div class="duvar"><a class="pr" href="https://www.behance.net/gallery/260727455/Emekli-Zamm-61-bin-izlenen-Facebook-videosu" target="_blank" rel="noopener"><figure><img src="b/emekli.webp?2" alt="" loading="lazy"></figure><h3>Emekli Zammı</h3><span>En çok izlenen Facebook videom</span></a><a class="pr" href="https://www.behance.net/gallery/260780565/Ayn-Eleman-Kedi-Instagram-Reels" target="_blank" rel="noopener"><figure><img src="b/kedi.webp?2" alt="" loading="lazy"></figure><h3>Ayın Elemanı Kedi</h3><span>Instagram Reels</span></a><a class="pr" href="https://www.behance.net/gallery/260778561/103-bin-lira-kaca-boeluenuer-X-haber-videosu" target="_blank" rel="noopener"><figure><img src="b/baskan.webp?2" alt="" loading="lazy"></figure><h3>103 Bin Lira Kaça Bölünür?</h3><span>X, haber videosu</span></a><a class="pr" href="https://www.behance.net/gallery/260739715/S-400ler-gitti-nereye-X-icin-haber-videosu" target="_blank" rel="noopener"><figure><img src="b/s400.webp?2" alt="" loading="lazy"></figure><h3>S-400’ler Gitti, Nereye?</h3><span>X, haber videosu</span></a><a class="pr" href="https://www.behance.net/gallery/260775449/Durdur-Erzurum-otobues-kazas-haber-videosu" target="_blank" rel="noopener"><figure><img src="b/erzurum.webp?2" alt="" loading="lazy"></figure><h3>“Durdur!”</h3><span>Facebook, haber videosu</span></a><a class="pr" href="https://www.behance.net/gallery/260743951/Elektrik-Faturas-Iskla-yazlan-haber-videosu" target="_blank" rel="noopener"><figure><img src="b/elektrik.webp?2" alt="" loading="lazy"></figure><h3>Elektrik Faturası</h3><span>Facebook, haber videosu</span></a><a class="pr" href="https://www.behance.net/gallery/260765205/Piyango-70-milyonu-almaya-gelmeyen-talihli" target="_blank" rel="noopener"><figure><img src="b/piyango.webp?2" alt="" loading="lazy"></figure><h3>70 Milyonun Talihlisi</h3><span>Facebook, haber videosu</span></a><a class="pr" href="https://www.behance.net/gallery/260727787/Havana-Neden-Vuruldu-X-icin-haber-videosu" target="_blank" rel="noopener"><figure><img src="b/kuba.webp?2" alt="" loading="lazy"></figure><h3>Havana Neden Vuruldu?</h3><span>X, haber videosu</span></a><a class="pr" href="https://www.behance.net/gallery/260765037/Bos-yaprak-54-bin-fonzedenin-haberi" target="_blank" rel="noopener"><figure><img src="b/fonzede.webp?2" alt="" loading="lazy"></figure><h3>54 Bin Fonzede</h3><span>X, haber videosu</span></a><a class="pr" href="https://www.behance.net/gallery/260437317/Bir-Bardak-Su-5-Ayr-Reklam" target="_blank" rel="noopener"><figure><img src="b/su.webp?2" alt="" loading="lazy"></figure><h3>Bir Bardak Su, 5 Ayrı Reklam</h3><span>Aynı ürüne beş ayrı reklam dili</span></a></div>
+  <div class="dolu"><a href="https://www.behance.net/gallery/260765413/Muesteriye-nek-Dedi-Instagram-Haber-Videosu" target="_blank" rel="noopener"><img src="k/62.webp?3" alt="Gucci projesi" loading="lazy"></a><a href="https://www.behance.net/gallery/260735033/Koetue-Fotografa-50-Bin-Dolar-Reels-nasl-yapld" target="_blank" rel="noopener"><img src="k/61.webp?3" alt="Kötü fotoğrafçı projesi" loading="lazy"></a><a href="https://www.behance.net/gallery/260500153/Ylbasna-Hangisi-Kuruyemis-Reelsi-Nasl-Yapld" target="_blank" rel="noopener"><img src="k/60.webp?3" alt="Kuruyemiş projesi" loading="lazy"></a><a href="https://www.behance.net/gallery/260493507/Lescon-Benzinlikte-Dogdu" target="_blank" rel="noopener"><img src="k/59.webp?3" alt="Lescon projesi" loading="lazy"></a><a href="https://www.behance.net/gallery/260459313/1-Kutu-Pringles-2-Paket-Patos-Marka-videosu" target="_blank" rel="noopener"><img src="k/57.webp?3" alt="Cips projesi" loading="lazy"></a><a href="https://www.behance.net/gallery/260458599/Netflix-mi-Disney-m-Marka-karslastrma-videosu" target="_blank" rel="noopener"><img src="k/58.webp?3" alt="Netflix ve Disney+ projesi" loading="lazy"></a><a href="https://www.behance.net/gallery/260437239/Cikolata-Kac-Para-Marka-Karslastrma-Videosu" target="_blank" rel="noopener"><img src="k/55.webp?3" alt="Çikolata projesi" loading="lazy"></a><a href="https://www.behance.net/gallery/260437191/Latte-Kac-Para-Marka-Videosu" target="_blank" rel="noopener"><img src="k/53.webp?3" alt="Latte projesi" loading="lazy"></a><a href="https://www.behance.net/gallery/260437125/Nutella-m-Peripella-m-Bcakla-Kurgulanan-Video" target="_blank" rel="noopener"><img src="k/54.webp?3" alt="Nutella projesi" loading="lazy"></a><a href="https://www.behance.net/gallery/260437039/HA-Kac-Para-Marka-Kimligi" target="_blank" rel="noopener" aria-label="HA! kimliği projesi" style="display:grid;place-items:center;padding:14%"><svg viewBox="0 0 300 226" role="img" aria-label="HA!"><g transform="rotate(-6 150 110)"><text x="0" y="205" font-family="Anton,Impact" font-size="200" fill="#4a0a1c" textLength="192">HA</text><g transform="translate(214 3) rotate(9 40 90)" fill="#e5202e"><path d="M40 0 78 34 68 146H12L2 34Z"/><circle cx="40" cy="33" r="10" fill="#ffcb1f"/><circle cx="40" cy="184" r="21"/></g></g></svg></a></div>
   <a class="koca" id="koca" href="https://www.behance.net/slckzkan" target="_blank" rel="noopener"><canvas aria-hidden="true"></canvas><strong>Bütün projeleri gör</strong><svg viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="8" aria-hidden="true"><path d="M10 50 48 12M16 12h32v32"/></svg></a>
 </div></section>
 
@@ -164,7 +164,7 @@ section{padding:clamp(72px,9vw,150px) var(--g)}
     <a class="perde" id="perde" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"></a>
   </div>
   <div class="sira" id="sira"></div>
-  <p class="dip">İzlenme sayıları 31 Aralık 2026’da alındı.</p>
+  <p class="dip">İzlenme sayıları 1 Ocak 2027’de alındı.</p>
 </div></section>
 
 <section class="ha" id="ha"><div class="ic">
@@ -176,7 +176,7 @@ section{padding:clamp(72px,9vw,150px) var(--g)}
 <section class="hb" id="haber"><div class="ic">
   <div class="bas"><h2>Gündemi kendi adımla anlatıyorum</h2><p>X ve Facebook’ta maaşı, zammı, emekliliği ve dünya gündemini anlatıyorum. Videoları her platformun izleyicisine göre ayrı hazırlıyorum.</p></div>
   <div class="ikili">
-    <div><h3>Facebook</h3><p>Emekli zammı videosu 61 bin, asgari ücret videosu 28 bin izlendi.</p><div class="uc" id="fb"></div><a class="ackb" href="https://www.facebook.com/slckzkan" target="_blank" rel="noopener">facebook.com/slckzkan</a></div>
+    <div><h3>Facebook</h3><p>Emekli zammı videosu 69 bin, asgari ücret videosu 28 bin izlendi.</p><div class="uc" id="fb"></div><a class="ackb" href="https://www.facebook.com/slckzkan" target="_blank" rel="noopener">facebook.com/slckzkan</a></div>
     <div><h3>X</h3><p>Asgari ücret komisyonunu anlattığım video 23,7 bin görüntülendi.</p><div class="uc" id="xx"></div><a class="ackb" href="https://x.com/slckzkan" target="_blank" rel="noopener">x.com/slckzkan</a></div>
   </div>
 </div></section>
@@ -207,7 +207,7 @@ section{padding:clamp(72px,9vw,150px) var(--g)}
     <li><a href="https://x.com/slckzkan" target="_blank" rel="noopener"><b>X</b><span>@slckzkan</span></a></li>
     <li><a href="https://www.youtube.com/@hakacpara" target="_blank" rel="noopener"><b>YouTube</b><span>@hakacpara</span></a></li>
   </ul>
-  <p class="son">© 2026 Selçuk Özkan, Konya</p>
+  <p class="son">© 2027 Selçuk Özkan, Konya</p>
 </div></footer>
 <script src="js/matter.min.js" defer></script>
 <script>
@@ -218,25 +218,26 @@ const $=i=>document.getElementById(i),AZ=matchMedia('(prefers-reduced-motion: re
 const FB='https://www.facebook.com/reel/',IG='https://www.instagram.com/reel/',XX='https://x.com/slckzkan/status/';
 /* platform, bağlantı, kapak, ad, izlenme, ara kareler */
 const V=[
-['Facebook',FB+'1730858735055940','emekli','Emekliye zam var, para aynı mı?',61000,['emekli-yuru','emekli-hesap','emekli-bank','emekli-neden','emekli-damga']],
+['Facebook',FB+'1730858735055940','emekli','Emekliye zam var, para aynı mı?',69000,['emekli-yuru','emekli-hesap','emekli-bank','emekli-neden','emekli-damga']],
 ['Instagram',IG+'DgmgK4Jg7DS/','isci','Asgari ücret masasında işçinin yeri boş mu?',30900,[]],
 ['Facebook',FB+'28976062788761634','masa','Asgari ücret masasında kim var?',28000,['masa-0','masa-2','masa-3','masa-4']],
 ['X',XX+'2130612401502646757','komisyon','Asgari ücret için komisyon toplandı',23700,['komisyon-1','komisyon-2','komisyon-3','komisyon-4']],
-['Instagram',IG+'Dg-oKxSs7G1/','dugun','Savaş yılında düğün',6320,[]],
+['Instagram',IG+'Dg-oKxSs7G1/','dugun','Savaş yılında düğün',6322,[]],
 ['Facebook',FB+'1542560517694526','vahdettin','Meclis heyetinin Vahdettin ziyareti',6100,['vahdettin-0','vahdettin-3','vahdettin-2','vahdettin-4']],
-['Instagram',IG+'DgVG-6suBJU/','cay','Emekli ocakta ne alacak?',4573,[]],
+['Instagram',IG+'DgVG-6suBJU/','cay','Emekli ocakta ne alacak?',4580,[]],
 ['Instagram',IG+'Df4yzKGBDBM/','gaz','Doğalgazda sınırı aşarsan ne olur?',4344,[]],
-['Instagram',IG+'Df2g-X9S3UF/','seker','Şeker neden ucuzladı?',3559,[]],
+['Instagram',IG+'Df2g-X9S3UF/','seker','Şeker neden ucuzladı?',3560,[]],
 ['Instagram',IG+'Dfx1-oChf-u/','fransa','Fransa 2, Türkiye 1',3343,[]],
 ['Facebook',FB+'980846904781745','zammi','Zam mı, emeklilik mi?',2700,[]],
 ['Instagram',IG+'DgSU7EuNjF0/','batum','Beşiktaş neden Batum’da?',2666,[]],
-['Instagram',IG+'Dg0LDMlM6nk/','icra26','26,7 milyon icra dosyası',2587,[]],
+['Facebook',FB+'1166806519594436','erzurum','Otobüs kazası: “Durdur!” diye bağırdılar',2600,['erzurum-1','erzurum-2','erzurum-4']],
+['Instagram',IG+'Dg0LDMlM6nk/','icra26','26,7 milyon icra dosyası',2588,[]],
 ['Facebook',FB+'1427429779024248','gol','3 dakikada 2 gol',2100,[]],
-['X',XX+'2131076878983201249','kademeli','Kademeli emeklilik: Bir gün fark, 15 yıl',1987,[]],
-['X',XX+'2131429952864329788','icralik','İcralık Türkiye',1271,[]],
+['X',XX+'2131076878983201249','kademeli','Kademeli emeklilik: Bir gün fark, 15 yıl',1995,[]],
+['X',XX+'2131429952864329788','icralik','İcralık Türkiye',1280,[]],
 ['Facebook',FB+'1105745045815594','icralik','İcralık Türkiye',1000,[]],
 ['Facebook',FB+'4668817400069267','kademeli','Kademeli emeklilik: Bir gün fark, 15 yıl',1000,[]],
-['X',XX+'2135442562894721118','zam','Asgari ücrete zam: Şubatta cebinde ne var?',624,[]]];
+['X',XX+'2135442562894721118','zam','Asgari ücrete zam: Şubatta cebinde ne var?',641,[]]];
 const yol=n=>n[0]=='k'&&/\d/.test(n[1])?`k/${n.slice(1)}.webp?3`:`v/${n}.webp`;
 const fmt=n=>n>=1e4?(n/1e3).toLocaleString('tr-TR')+' bin':n.toLocaleString('tr-TR');
 
@@ -347,7 +348,7 @@ const uc=(id,l)=>$(id).innerHTML=l.map(v=>`<a href="${v[1]}" target="_blank" rel
 uc('fb',V.filter(v=>v[0]==='Facebook').slice(0,3));uc('xx',V.filter(v=>v[0]==='X').slice(0,3));
 
 /* ---- son videolar şeridi ---- */
-(()=>{const K=[["Dhad-6ENgb1","60","Yılbaşına hangi kuruyemiş?"],["DhaGIcDgek1","59","Halı saha ayakkabısı benzinlikte doğdu"],["DhXkzUSBzjz","58","Netflix mi, Disney+ mı?"],["DhVXjfzBOHR","57","200 liraya hangi cips?"],["DhTVwG1vz-K","55","Hangi çikolata daha az şekerli?"],["DhS87hyM1CH","54","Nutella'nın ne kadarı fındık?"],["DhSa-31ROVW","53","Hangi latte uyutmaz?"],["DhQhGauRl8q","02","Restoranda servis ücreti yasak"],["DhQX2lmOjSm","03","iPhone Gürcistan'da kaça?"],["DhP2Yb3hBNT","04","Ekmeğe %35 zam mı?"],["DhP16SMPnpw","05","ŞOK'ta geçen yılın fiyatı"],["DhNzO56sz7G","06","Yılbaşı hindisi kaç lira?"],["DhGDOKGS__e","08","Markette Hermès"],["DhAKoFXBwTp","10","Motorinin ne kadarı vergi?"],["Df2g-X9S3UF","31","Şeker neden ucuzladı?"]];
+(()=>{const K=[["DhqXrM5vAtF","63","Ayın elemanı kedi çıktı"],["Dhpg1BzyFzv","62","Gucci patronu müşteriye inek dedi"],["DhnEqqwhK0D","61","Kötü çekene 50 bin dolar"],["Dhad-6ENgb1","60","Yılbaşına hangi kuruyemiş?"],["DhaGIcDgek1","59","Halı saha ayakkabısı benzinlikte doğdu"],["DhXkzUSBzjz","58","Netflix mi, Disney+ mı?"],["DhVXjfzBOHR","57","200 liraya hangi cips?"],["DhTVwG1vz-K","55","Hangi çikolata daha az şekerli?"],["DhS87hyM1CH","54","Nutella'nın ne kadarı fındık?"],["DhSa-31ROVW","53","Hangi latte uyutmaz?"],["DhQhGauRl8q","02","Restoranda servis ücreti yasak"],["DhQX2lmOjSm","03","iPhone Gürcistan'da kaça?"],["DhP2Yb3hBNT","04","Ekmeğe %35 zam mı?"],["DhP16SMPnpw","05","ŞOK'ta geçen yılın fiyatı"],["DhNzO56sz7G","06","Yılbaşı hindisi kaç lira?"]];
 const r=$('ray');r.innerHTML=K.map(v=>`<a href="${IG}${v[0]}/" target="_blank" rel="noopener"><img src="k/${v[1]}.webp?3" width="540" height="720" loading="lazy" alt="${v[2]}" draggable="false"></a>`).join('');
 let b=null,s0,hiz=0,gor=false,dur=false,sx=0;new IntersectionObserver(e=>gor=e[0].isIntersecting).observe(r);
 r.addEventListener('dragstart',e=>e.preventDefault());
